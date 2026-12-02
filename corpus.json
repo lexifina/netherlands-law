@@ -1,0 +1,21 @@
+{
+ "corpus": "nl/national/acts",
+ "path": "netherlands/national/acts",
+ "acts": 42436,
+ "future_branch": "toekomst",
+ "publisher": "KOOP, wetten.overheid.nl (Basiswettenbestand)",
+ "name": "Netherlands",
+ "code": "NL",
+ "language": "nl",
+ "coverage": "42436 acts, 63819 dated versions from 1815-02-13 to 2026-11-06",
+ "history": "in-force",
+ "history_from": "1815-02-13",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: KOOP, wetten.overheid.nl (Basiswettenbestand).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(ikel|\\.) ?{n}([^0-9a-z]|$)"
+ }
+}
